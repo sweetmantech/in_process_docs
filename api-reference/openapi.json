@@ -1946,6 +1946,20 @@
             }
           },
           {
+            "name": "sort",
+            "in": "query",
+            "description": "Only applicable when `artist` is provided. Order of the artist timeline by release date: `newest` first (default) or `oldest` first.",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "newest",
+                "oldest"
+              ],
+              "default": "newest"
+            }
+          },
+          {
             "name": "protocol",
             "in": "query",
             "description": "Filter moments by collection protocol. When omitted, returns moments from all protocols.",
