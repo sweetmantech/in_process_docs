@@ -1960,6 +1960,28 @@
             }
           },
           {
+            "name": "from",
+            "in": "query",
+            "description": "Only applicable when `artist` is provided. Returns moments released at or after this time (inclusive). Release time is the sale start, or the creation time when there is none.",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": "2026-12-01T00:00:00.000Z"
+            }
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "description": "Only applicable when `artist` is provided. Returns moments released before this time (exclusive). Must be later than `from` when both are provided.",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "format": "date-time",
+              "example": "2026-12-11T00:00:00.000Z"
+            }
+          },
+          {
             "name": "protocol",
             "in": "query",
             "description": "Filter moments by collection protocol. When omitted, returns moments from all protocols.",
